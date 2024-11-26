@@ -187,7 +187,8 @@ No direct access to the interpreter like #!/usr/bin/zsh.
 Always use $() instead of backquotes ``.
 
 ## Variables
-Use the statement "local" for each variable use in a function.
+Use the statement "local" for each variable use in a function.<br/>
+The explicit statement "local -a" is required for array declaration in strict mode.
 
 ## Comments
 Documentation is generated from file headers.
