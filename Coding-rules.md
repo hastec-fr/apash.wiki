@@ -1,16 +1,11 @@
-# Folder hierarchy
-The following folder hierachy must be respected:
+<div align='center' id='apash-top'>
+  <a href='https://github.com/hastec-fr/apash'>
+    <img alt='apash-logo' src='./assets/apash-logo.svg'/>
+  </a>
 
-| Folder   | Brief                                             |
------------|---------------------------------------------------|
-|assets    | Resources about the project like images and minified versions.  |
-|cache     | List of dependecies per library.  |
-|doc       | ⚠️ NO MANUAL UPDATE in this folder. <br/>Auto-generated documentation relative to the code version.|
-|docker    | Docker files generating container with the desired shell version. |
-|spec      | Specification how the function should work. It drives and check the development. |
-|src       | Source files of the libraries |
-|tmp       | Temporary files (currently only for compatibility matrix) not essential and can be remove at any time. |
-|utils     | Apash utilities (installer/uninstaller...). |
+  # Apash
+</div>
+<br/>
 
 # Naming convention
 ## Packages 

@@ -1,8 +1,19 @@
-# Welcome to the Apash wiki!
 
+<div align='center' id='apash-top'>
+  <a href='https://github.com/hastec-fr/apash'>
+    <img alt='apash-logo' src='./assets/apash-logo.svg'/>
+  </a>
+
+  # Apash
+</div>
+<br/>
+
+# Welcome to the Apash wiki!
 Apash is a shell library offering a functional layer and portable mechanism for some basic operations. It also provides some facilitations to swap between shells and their versions for testing snippets and allow to trace errors and call stacks.
 
-This wiki give you the last version of the [API](doc/fr/hastec/apash.md) documentation and the way to [contribute](Contribute.md) with associated [coding rules](Coding-rules.md).
+This wiki give you how the project structured, the way to [contribute](Contribute.md) and the associated [coding rules](Coding-rules.md).
+<br/>
+<br/>
 
 # Why Apash ?
 I join the author of [Shellspec](https://shellspec.info/why.html) to the fact that's better to code in another language. And as he mentionned, I was often facing shells without any admin rights and no tools available on the machine (only copy/paste as solution). So I wanted a single script which provide a functional layer and facilitate my developments.<br/>

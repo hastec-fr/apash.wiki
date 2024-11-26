@@ -1,3 +1,12 @@
+<div align='center' id='apash-top'>
+  <a href='https://github.com/hastec-fr/apash'>
+    <img alt='apash-logo' src='./assets/apash-logo.svg'/>
+  </a>
+
+  # Apash
+</div>
+<br/>
+
 # How to contribute ?
 Thank you for your interest. Please find below the steps to achieve for a contribution.
 
