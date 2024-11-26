@@ -3,7 +3,7 @@
   So fixed header will not work until they authorize it.
   SVG trick does not look to work anymore.
 -->
-
+<!--
 <style>
   table {
     border-collapse: separate;
@@ -50,11 +50,11 @@
     color: black;
   }
 </style>
-
+-->
 
 <div align='center' id='apash-top'>
   <a href='https://github.com/hastec-fr/apash'>
-    <img alt='apash-logo' src='../../../../assets/apash-logo.svg'/>
+    <img alt='apash-logo' src='../../../assets/apash-logo.svg'/>
   </a>
 
   # Apash
