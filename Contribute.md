@@ -8,7 +8,9 @@
 <br/>
 
 # How to contribute ?
-Thank you for your interest. Please find below the steps to achieve for a contribution.
+Thank you for your interest. Please find below the steps to achieve for a contribution. <br/>
+Note that the generic github workflow is at the following [location](https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project)
+([fr](https://docs.github.com/fr/get-started/exploring-projects-on-github/contributing-to-a-project)).
 
 
 ## Step 1 - Fork and Clone

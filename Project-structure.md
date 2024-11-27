@@ -22,8 +22,6 @@ The following folder hierachy must be respected:
 |tmp       | Temporary files (currently only for compatibility matrix) not essential and can be remove at any time. |
 |utils     | Apash utilities (installer/uninstaller...). |
 
-<br/>
-<br/>
 
 ## Call Stack
 ### Apash Library
