@@ -8,7 +8,7 @@
 <br/>
 
 # How to contribute ?
-Thank you for your interest. Please find below the steps to achieve for a contribution. <br/>
+Thank you for your interest. Please find below the steps required to make a contribution. <br/>
 Note that the generic github workflow is at the following [location](https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project)
 ([fr](https://docs.github.com/fr/get-started/exploring-projects-on-github/contributing-to-a-project)).
 
@@ -28,7 +28,7 @@ gh repo fork "hastec-fr/apash"
 git clone "https://github.com/<myself>/apash.git"
 ```
 
-3. Go on the desired branch (or remain on main if it was the choosen one).
+3. Go on the desired branch (or remain on main if it was the chosen one).
 ```bash
 # git checkout <mybranh>
 git checkout APASH_INT_0.3.0
@@ -36,7 +36,7 @@ git checkout APASH_INT_0.3.0
 
 
 ## Step 2 - Configuration (if not already)
-If you didn't install apash before, initialize the startup scripts by using the command in the workspace directory:
+If you've never installed apash before, initialize the startup scripts by using the command in the workspace directory:
 
 Create the startup scripts if they do not exist
 ```bash
@@ -50,7 +50,7 @@ From your current workspace, add apash lines to the startup script.
 ```
 
 Create a symbolic link to point to your workspace directory (default directory).<br/>
-When using "Git bash", prefer to create the symlink with powershell.<br/>
+When using "Git bash", it is preferable to create the symlink with powershell.<br/>
 Because ln could copy instead of creating a link.
 ```powershell
 # With a powershell having developer or admin rights, in the apash directory:
@@ -62,9 +62,9 @@ Otherwise:
 ln -s "$PWD" "$HOME/.apash"
 ```
 
-Otherwise you have to play with the variable APASH_HOME_DIR in startup script by changing its value with your current workspace (to take it into account).
+Otherwise you have to play with the variable APASH_HOME_DIR in the startup script by changing its value with your current workspace (to take it into account).
 
-## Step 3 - Install shellspec (if not already)
+## Step 3 - Install shellspec (if not done already)
 ```bash
 curl -fsSL "https://git.io/shellspec" | sh -s -- --yes
 echo "PATH=\$PATH:\$HOME/.local/bin" >> "$HOME/.bashrc"
@@ -76,7 +76,7 @@ apash test $APASH_HOME_DIR/spec/fr/hastec/apash/lang/Math/abs_spec.sh
 ```
 
 ## Step 4 - Developments
-  In case of new feature, have a look on the Apache commons library if it exists to reproduce the same documentation (and similar prototype). Find below an example on how to develop a new function **but adapt it with your own function**.
+  In the case of new feature, have a look at the Apache commons library if it exists to reproduce the same documentation (and a similar prototype). Find below an example of how to develop a new function **but adapt it with your own function**.
   
   * 4.1 - Create your package.
     ```bash
@@ -89,7 +89,7 @@ apash test $APASH_HOME_DIR/spec/fr/hastec/apash/lang/Math/abs_spec.sh
         $APASH_HOME_DIR/src/fr/hastec/apash/commons-io/FileNameUtils/getExtension.sh
     ```
 	
-  * 4.3 - Develop the fonction taking care to modify comments an import.
+  * 4.3 - Develop the function making sure to modify comments and imports.
   
   * 4.4 - Develop the corresponding tests.
     ```bash
@@ -98,7 +98,7 @@ apash test $APASH_HOME_DIR/spec/fr/hastec/apash/lang/Math/abs_spec.sh
         $APASH_HOME_DIR/spec/fr/hastec/apash/commons-io/FileNameUtils/getExtension_spec.sh
     ```
 	
-  * 4.5 - Do a test of your import and function can be called.
+  * 4.5 - Test your import and if the function can be called.
     ```bash
     apash.import "fr.hastec.apash.commons-io.FileNameUtils.getExtension"
     ```
@@ -126,13 +126,13 @@ apash test $APASH_HOME_DIR/spec/fr/hastec/apash/lang/Math/abs_spec.sh
 ## Step 5 - The pull request.
   * 5.1 - Go back to your github fork and click on the button **"Contribute"**.<br/>
   Choose the corresponding integration branch (by example APASH_INT_0.2.0).<br/>
-  Enter the relative title and if necessary a description.<br/>
+  Enter the relative title and, if necessary, a description.<br/>
   Example: Add function FileNameUtils.getExtension<br/>
   Click on the button Create pull request (Keep Allow edits by mainteners checked by default).
   
   * 5.2 - Stay aware about feedbacks of the mainteners.
 
-That's done, if you're at this step, really THANK YOU for your contribution.
-Don't forget to put a star, it could help a lot !!
+You're done, if you're at this step, really THANK YOU for your contribution.
+Don't forget giving a star, it could help a lot !!
 
-No need to create the documentation, it would be done globally.
+No need to create the documentation, it should be done globally.
