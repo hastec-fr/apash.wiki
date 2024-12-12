@@ -12,6 +12,7 @@ Thank you for your interest. Please find below the steps required to make a cont
 Note that the generic github workflow is at the following [location](https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project)
 ([fr](https://docs.github.com/fr/get-started/exploring-projects-on-github/contributing-to-a-project)).
 
+Please note you can start a discussion on [github](https://github.com/hastec-fr/apash/discussions) or join the discord [channel](https://discord.com/channels/1291400145665003632/1291400146105663548).
 
 ## Step 1 - Fork and Clone
 1. Fork the repository using github "https://github.com/hastec-fr/apash/fork"
